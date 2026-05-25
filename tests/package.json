@@ -1,0 +1,11 @@
+{
+  "name": "brute-force-rate-limiter-tests",
+  "version": "1.0.0",
+  "description": "Tests for the brute force rate limiter demo",
+  "main": "test.js",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "dependencies": {}
+}

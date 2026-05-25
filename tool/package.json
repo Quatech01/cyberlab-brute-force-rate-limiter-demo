@@ -1,0 +1,11 @@
+{
+  "name": "brute-force-rate-limiter-tool",
+  "version": "1.0.0",
+  "description": "Detects missing brute-force protection on login endpoints",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Uchechukwu Odoemelam",
+  "dependencies": {}
+}
